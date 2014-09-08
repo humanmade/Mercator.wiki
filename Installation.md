@@ -10,6 +10,12 @@ require WPMU_PLUGIN_DIR . '/mercator/mercator.php';
 
 ```
 
+Note that you'll also need sunrise enabled in your `wp-config.php`:
+
+```php
+define( 'SUNRISE', true );
+```
+
 ## Why sunrise?
 Mercator needs to load before WordPress loads the current site. MU plugins and
 network activated plugins load after this, as the latter relies on the site's
